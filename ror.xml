@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:ror="http://rorweb.com/0.1/" >
+<channel>
+  <title>ROR Sitemap for https://phonixying.github.io/ERPCoach/</title>
+  <link>https://phonixying.github.io/ERPCoach/</link>
+
+<item>
+     <link>https://phonixying.github.io/ERPCoach/</link>
+     <title>ERP Coach — ERP 自助練習</title>
+     <description>循序漸進的 ERP 練習與 SUDS 記錄：分級暴露、趨勢與提醒，資料本機保存。</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>0</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/zh/</link>
+     <title>ERP Coach — ERP 自助练习</title>
+     <description>循序渐进的 ERP 练习与 SUDS 记录：分级暴露、趋势与提醒，数据本地保存。</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/en/</link>
+     <title>ERP Coach: ERP Practice</title>
+     <description>Self-help ERP practice with SUDS tracking, trends, reminders, and crisis resources — private and on-device.</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/pt/</link>
+     <title>ERP Coach: Prática de ERP</title>
+     <description>Prática de ERP com registro de SUDS, tendências, lembretes e recursos de crise — privada e no dispositivo.</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/ru/</link>
+     <title>ERP Coach: ERP‑практика</title>
+     <description>ERP‑практика с записью SUDS, трендами, напоминаниями и ресурсами помощи — приватно и на устройстве.</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/es/</link>
+     <title>ERP Coach: Práctica de ERP</title>
+     <description>Práctica de ERP con registro de SUDS, tendencias, recordatorios y recursos de crisis — privada y en el dispositivo.</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/ko/</link>
+     <title>ERP Coach: ERP 연습</title>
+     <description>SUDS 기록, 추세, 알림, 위기 자원이 포함된 ERP 연습 — 개인 정보는 기기 내에 저장.</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/fa/</link>
+     <title>ERP Coach: تمرین ERP</title>
+     <description>تمرین ERP با ثبت SUDS، روندها، یادآورها و منابع بحران — خصوصی و روی دستگاه.</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+<item>
+     <link>https://phonixying.github.io/ERPCoach/ja/</link>
+     <title>ERP Coach: ERP 練習</title>
+     <description>SUDS 記録、トレンド、通知、危機リソースを備えた ERP 練習。データは端末内に保存。</description>
+     <ror:updatePeriod></ror:updatePeriod>
+     <ror:sortOrder>1</ror:sortOrder>
+     <ror:resourceOf>sitemap</ror:resourceOf>
+</item>
+</channel>
+</rss>
